@@ -4,8 +4,8 @@
 
 <!-- repomap:auto:start (tools/repomap.py — لا تعدّل يدوياً) -->
 ## Code index (auto)
-> 16 ملفاً · 941 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
-> الأكبر: MainActivity.kt 212 · repomap.py 146 · apply-to-all-repos.yml 106 · build.yml 104 · new-project.yml 95 · unpack-zip.yml 79 · CLAUDE.md 44 · repomap.yml 41
+> 17 ملفاً · 1048 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
+> الأكبر: MainActivity.kt 212 · repomap.py 146 · ui_audit.py 107 · apply-to-all-repos.yml 106 · build.yml 104 · new-project.yml 95 · unpack-zip.yml 79 · CLAUDE.md 44
 
 ### ./
 - CLAUDE.md (44)
@@ -31,4 +31,5 @@
 - repo-map.md (17)
 ### tools/
 - repomap.py (146): files, symbols, build, main
+- ui_audit.py (107): kt_files, audit, top, render, main
 <!-- repomap:auto:end -->
